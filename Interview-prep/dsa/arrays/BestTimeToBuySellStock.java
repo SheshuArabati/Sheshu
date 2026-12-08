@@ -1,3 +1,5 @@
+// (LeetCode 121, Easy, 15 min)
+
 class Solution {
     public int maxProfit(int[] prices) {
         int buyingPrice = prices[0];

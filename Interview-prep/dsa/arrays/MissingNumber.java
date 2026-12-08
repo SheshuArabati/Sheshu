@@ -1,3 +1,5 @@
+// (LeetCode 268, Easy, 15 min)
+
 class Solution {
     public int missingNumber(int[] nums) {
         int n = nums.length;
